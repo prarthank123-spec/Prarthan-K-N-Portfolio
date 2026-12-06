@@ -49,7 +49,7 @@ export function DossierRightPane({
               style={{ backgroundColor: 'var(--accent)' }}
             />
             <span className="dossier-mono text-[10px] text-[var(--ink-muted)]">
-              2026 / Intern
+              Mar–Nov 2026 / Clinical
             </span>
           </div>
           <p className="text-sm font-semibold text-[var(--ink)]">

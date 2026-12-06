@@ -41,7 +41,7 @@ export function DossierSidebar({ onOpenCv, onOpenStudio }: DossierSidebarProps) 
           {!imgError ? (
             <img
               src={PROFILE.portraitSrc}
-              alt={`${PROFILE.name} — Clinical Pharmacy Intern`}
+              alt={`${PROFILE.name} — PharmD (PB) Graduate`}
               onError={() => setImgError(true)}
               className="h-full w-full object-cover object-top brightness-95 contrast-[1.08] dark:brightness-90 dark:contrast-[1.12]"
             />
@@ -63,7 +63,7 @@ export function DossierSidebar({ onOpenCv, onOpenStudio }: DossierSidebarProps) 
           {PROFILE.name}
         </h2>
         <p className="dossier-mono mt-2 text-[10px] leading-relaxed text-[var(--ink-muted)]">
-          PharmD (PB) · B.Pharm · Clinical Intern · Karnataka, India
+          PharmD (PB) Graduate · B.Pharm · Karnataka, India
         </p>
 
         {/* Contact Core */}
